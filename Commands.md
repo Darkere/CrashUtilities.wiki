@@ -1,12 +1,5 @@
 
 
-options in "[]" are optional
-
-options in "<>" are required
-
-Make use of in-game suggestions for entities/tile entities
-
-You can always also find outputs in the log with commands to copy
 
 <details>
   <summary>Get log files and crash reports via command</summary>
@@ -92,5 +85,12 @@ The subcommands are used internally for uploading specific logs. 
  
 
  
+_options in "[]" are optional_
+
+_options in "<>" are required_
+
+_Make use of in-game suggestions for entities/tile entities_
+
+_You can always also find outputs in the log with commands to copy_
 
 
