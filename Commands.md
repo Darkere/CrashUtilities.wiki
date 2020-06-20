@@ -107,7 +107,6 @@ The subcommands are used internally for uploading specific logs. 
 
  
 
- 
 _options in "[]" are optional_
 
 _options in "<>" are required_
