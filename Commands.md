@@ -3,14 +3,19 @@
 
 <details>
   <summary>Get log files and crash reports via command</summary>
+
   /cu getLog
+
   Prints out options to upload or copy the latest crash report and or latest.logs
 
 The subcommands are used internally for uploading specific logs.   
 </details>
 
+***
+
 <details>
   <summary>Clear Items if there are more than X on the ground</summary>
+
    This feature is disabled by default! Enable it in the ServerConfig.  
   
    Checks the number of items on the ground every X minutes. If there are more than X items on the ground then call out X warnings every X seconds and 
@@ -19,6 +24,9 @@ The subcommands are used internally for uploading specific logs. 
    /cu callItemClear runs an immediate check if enabled.
 
 </details>
+
+***
+
 <details>
   <summary>Find chunks with large amounts of entities</summary>
 	/cu allEntities [dimension]
@@ -29,6 +37,9 @@ The subcommands are used internally for uploading specific logs. 
 
 	Generates a list of Chunks with entities of this type sorted by Count. Click to tp to the chunk. 
 </details>
+
+***
+
 <details>
   <summary>Find specific TileEntities in the world</summary>
 	/cu allLoadedTileEntities [dimension]
@@ -39,6 +50,9 @@ The subcommands are used internally for uploading specific logs. 
 
 	Generates a list of all tile entities of that type that are currently loaded. Click to tp to them.
 </details>
+
+***
+
 <details>
   <summary>Check RAM usage over time</summary>
 	/cu memoryCheck [number]
@@ -46,6 +60,9 @@ The subcommands are used internally for uploading specific logs. 
 	Prints a list of Memory usage over time. Check the ServerConfig for options.
 	
 </details>
+
+***
+
 <details>
   <summary>Send players to Spawn</summary>
 	/cu unstuck <player>
@@ -54,6 +71,9 @@ The subcommands are used internally for uploading specific logs. 
 	Works while the player is Offline!
 	
 </details>
+
+***
+
 <details>
   <summary>Crossdimensional Teleport Command</summary>
 	/cu tp <player> <position> [dimension]
@@ -61,6 +81,9 @@ The subcommands are used internally for uploading specific logs. 
 	Teleport command that works across dimensions
 	
 </details>
+
+***
+
 <details>
   <summary>Read and remove items from player inventories (Curio support)</summary>
 	/cu readInventory <player>
