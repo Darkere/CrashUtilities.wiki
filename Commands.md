@@ -98,7 +98,7 @@ The subcommands are used internally for uploading specific logs. 
 
  
 
-	/cu removeFromInventorySlot <player> <inventoryType> <slot>
+	/cu removeItemFromInventorySlot <player> <inventoryType> <slot>
 
 	Remove the item in the specified player slot. 
 
